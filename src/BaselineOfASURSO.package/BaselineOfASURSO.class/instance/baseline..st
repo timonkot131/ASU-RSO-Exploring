@@ -6,6 +6,6 @@ baseline: spec
 			spec package: 'ASURSO' with: [spec requires: #('NeoJSON')] .
 			spec package: 'ASURSO Obsidian' with: [spec requires: #('ASURSO')].
 			spec
-					group: 'Core' with: #(#'ASURSO');
-					group: 'Thin' with: #(#'ASURSO Obsidian').
+					group: 'Core' with: #('ASURSO');
+					group: 'Thin' with: #('ASURSO' 'ASURSO Obsidian').
 		]
