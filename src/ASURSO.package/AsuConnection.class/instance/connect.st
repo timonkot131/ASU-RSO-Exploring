@@ -2,5 +2,6 @@ connection
 connect
 	client 
 		path: '/services/security/login';
-		entity: (ZnEntity json: credentials asJson).
+		entity: ((ZnStringEntity type: 'application/json' asZnMimeType)
+string: credentials asJson).
 	client post.
