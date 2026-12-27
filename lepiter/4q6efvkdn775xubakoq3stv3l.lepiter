@@ -1,0 +1,926 @@
+{
+	"__schema" : "4.1",
+	"__type" : "page",
+	"children" : {
+		"__type" : "snippets",
+		"items" : [
+			{
+				"__type" : "textSnippet",
+				"children" : {
+					"__type" : "snippets",
+					"items" : [
+						{
+							"__type" : "pharoSnippet",
+							"children" : {
+								"__type" : "snippets",
+								"items" : [ ]
+							},
+							"createEmail" : {
+								"__type" : "email",
+								"emailString" : "<unknown>"
+							},
+							"createTime" : {
+								"__type" : "time",
+								"time" : {
+									"__type" : "dateAndTime",
+									"dateAndTimeString" : "2026-12-27T17:26:27.363+04:00"
+								}
+							},
+							"editEmail" : {
+								"__type" : "email",
+								"emailString" : "<unknown>"
+							},
+							"editTime" : {
+								"__type" : "time",
+								"time" : {
+									"__type" : "dateAndTime",
+									"dateAndTimeString" : "2026-12-27T17:26:27.363+04:00"
+								}
+							},
+							"uid" : {
+								"__type" : "uid",
+								"uidString" : "Rjet7mILhEWjCRz1GSxYOw=="
+							},
+							"code" : "Metacello new\n\trepository: 'github://timonkot131/ASU-RSO-Exploring:Filetreedev/src';\n\tbaseline: 'ASURSO';  \n\tload: 'Thin'"
+						},
+						{
+							"__type" : "pharoSnippet",
+							"children" : {
+								"__type" : "snippets",
+								"items" : [ ]
+							},
+							"createEmail" : {
+								"__type" : "email",
+								"emailString" : "<unknown>"
+							},
+							"createTime" : {
+								"__type" : "time",
+								"time" : {
+									"__type" : "dateAndTime",
+									"dateAndTimeString" : "2026-12-27T17:26:27.363+04:00"
+								}
+							},
+							"editEmail" : {
+								"__type" : "email",
+								"emailString" : "<unknown>"
+							},
+							"editTime" : {
+								"__type" : "time",
+								"time" : {
+									"__type" : "dateAndTime",
+									"dateAndTimeString" : "2026-12-27T17:26:27.363+04:00"
+								}
+							},
+							"uid" : {
+								"__type" : "uid",
+								"uidString" : "tGvlAApJrUaoklO32EGs/w=="
+							},
+							"code" : "Metacello new\n  repository: 'github://svenvc/NeoJSON/repository';\n  baseline: 'NeoJSON';\n  load."
+						},
+						{
+							"__type" : "pharoSnippet",
+							"children" : {
+								"__type" : "snippets",
+								"items" : [ ]
+							},
+							"createEmail" : {
+								"__type" : "email",
+								"emailString" : "<unknown>"
+							},
+							"createTime" : {
+								"__type" : "time",
+								"time" : {
+									"__type" : "dateAndTime",
+									"dateAndTimeString" : "2026-12-27T17:26:27.363+04:00"
+								}
+							},
+							"editEmail" : {
+								"__type" : "email",
+								"emailString" : "<unknown>"
+							},
+							"editTime" : {
+								"__type" : "time",
+								"time" : {
+									"__type" : "dateAndTime",
+									"dateAndTimeString" : "2026-12-27T17:27:35.443+04:00"
+								}
+							},
+							"uid" : {
+								"__type" : "uid",
+								"uidString" : "sCf/+5I+1UmvC/New+lQEA=="
+							},
+							"code" : "credentials := AsuCredentials  allInstances last"
+						},
+						{
+							"__type" : "textSnippet",
+							"children" : {
+								"__type" : "snippets",
+								"items" : [ ]
+							},
+							"createEmail" : {
+								"__type" : "email",
+								"emailString" : "<unknown>"
+							},
+							"createTime" : {
+								"__type" : "time",
+								"time" : {
+									"__type" : "dateAndTime",
+									"dateAndTimeString" : "2026-12-27T17:26:27.363+04:00"
+								}
+							},
+							"editEmail" : {
+								"__type" : "email",
+								"emailString" : "<unknown>"
+							},
+							"editTime" : {
+								"__type" : "time",
+								"time" : {
+									"__type" : "dateAndTime",
+									"dateAndTimeString" : "2026-12-27T17:26:27.363+04:00"
+								}
+							},
+							"uid" : {
+								"__type" : "uid",
+								"uidString" : "h+BZXHIqrECERiXuTgqFXg=="
+							},
+							"paragraphStyle" : {
+								"__type" : "textStyle"
+							},
+							"string" : "Решение проблемы с заданиями, что нужно указывать в moodle каждый раз новые задания"
+						},
+						{
+							"__type" : "pharoSnippet",
+							"children" : {
+								"__type" : "snippets",
+								"items" : [ ]
+							},
+							"createEmail" : {
+								"__type" : "email",
+								"emailString" : "<unknown>"
+							},
+							"createTime" : {
+								"__type" : "time",
+								"time" : {
+									"__type" : "dateAndTime",
+									"dateAndTimeString" : "2026-12-27T17:26:27.363+04:00"
+								}
+							},
+							"editEmail" : {
+								"__type" : "email",
+								"emailString" : "<unknown>"
+							},
+							"editTime" : {
+								"__type" : "time",
+								"time" : {
+									"__type" : "dateAndTime",
+									"dateAndTimeString" : "2026-12-27T17:26:27.363+04:00"
+								}
+							},
+							"uid" : {
+								"__type" : "uid",
+								"uidString" : "sbOO6vQa/kOg4Xhg0c17gg=="
+							},
+							"code" : "tasks :=\r\t{\r\tSubjectTask new\r\t\t\tname: 'Задание 1';\r\t\t\ttype: 'PracticalWork';\r\t\t\tfile: '/home/timonkot13/notebooks/Materials/Задания/Первое задание.docx' asFileReference.\r\t\t\t\r\tSubjectTask new\r\t\t\tname: 'Задание 2';\r\t\t\t\t\t\ttype: 'PracticalWork';\r\t\t\tfile: '/home/timonkot13/notebooks/Materials/Задания/Второе задание.docx' asFileReference.\r\t\r\tSubjectTask new\r\t\t\tname: 'Задание 3';\r\t\t\t\t\t\ttype: 'PracticalWork';\r\t\t\tfile: '/home/timonkot13/notebooks/Materials/Задания/Третье задание.docx' asFileReference.\r\tSubjectTask new\r\t\t\tname: 'Задание 4';\r\t\t\t\t\t\ttype: 'PracticalWork';\r\t\t\tfile: '/home/timonkot13/notebooks/Materials/Задания/Четвертое задание.pdf' asFileReference.\r\r\tSubjectTask new\r\t\t\tname: 'Задание 5';\r\t\t\t\t\t\ttype: 'PracticalWork';\r\t\t\tfile: '/home/timonkot13/notebooks/Materials/Задания/Четвертое задание.pdf' asFileReference.\r\t\r\tSubjectTask new\r\t\t\tname: 'Задание 6';\r\t\t\t\t\t\ttype: 'PracticalWork';\r\t\t\tfile: '/home/timonkot13/notebooks/Materials/Задания/Четвертое задание.pdf' asFileReference.\r\r\tSubjectTask new\r\t\t\tname: 'Задание 7';\r\t\t\t\t\t\ttype: 'PracticalWork';\r\t\t\tfile: '/home/timonkot13/notebooks/Materials/Задания/Четвертое задание.pdf' asFileReference.\r\r\tSubjectTask new\r\t\t\tname: 'Задание 8';\r\t\t\t\t\t\ttype: 'PracticalWork';\r\t\t\tfile: '/home/timonkot13/notebooks/Materials/Задания/Четвертое задание.pdf' asFileReference.\r\t\t\t\tSubjectTask new\r\t\t\tname: 'Задание 9';\r\t\t\t\t\t\ttype: 'PracticalWork';\r\t\t\tfile: '/home/timonkot13/notebooks/Materials/Задания/Четвертое задание.pdf' asFileReference.\r\t\t\t\r\t\t\t\tSubjectTask new\r\t\t\tname: 'Теория 1';\r\t\t\t\t\t\ttype: 'PracticalWork';\r\t\t\tfile: '/home/timonkot13/notebooks/Materials/Задания/Четвертое задание.pdf' asFileReference.\r\r\tSubjectTask new\r\t\t\tname: 'Теория 2';\r\t\t\t\t\t\ttype: 'PracticalWork';\r\t\t\tfile: '/home/timonkot13/notebooks/Materials/Задания/Четвертое задание.pdf' asFileReference.\r\t\t\t\r\t}"
+						},
+						{
+							"__type" : "pharoSnippet",
+							"children" : {
+								"__type" : "snippets",
+								"items" : [ ]
+							},
+							"createEmail" : {
+								"__type" : "email",
+								"emailString" : "<unknown>"
+							},
+							"createTime" : {
+								"__type" : "time",
+								"time" : {
+									"__type" : "dateAndTime",
+									"dateAndTimeString" : "2026-12-27T17:26:27.363+04:00"
+								}
+							},
+							"editEmail" : {
+								"__type" : "email",
+								"emailString" : "<unknown>"
+							},
+							"editTime" : {
+								"__type" : "time",
+								"time" : {
+									"__type" : "dateAndTime",
+									"dateAndTimeString" : "2026-12-27T17:26:27.363+04:00"
+								}
+							},
+							"uid" : {
+								"__type" : "uid",
+								"uidString" : "prOz/jZk0Eu5l/awN/gcPw=="
+							},
+							"code" : "response tasks: tasks "
+						},
+						{
+							"__type" : "pharoSnippet",
+							"children" : {
+								"__type" : "snippets",
+								"items" : [ ]
+							},
+							"createEmail" : {
+								"__type" : "email",
+								"emailString" : "<unknown>"
+							},
+							"createTime" : {
+								"__type" : "time",
+								"time" : {
+									"__type" : "dateAndTime",
+									"dateAndTimeString" : "2026-12-27T17:26:27.363+04:00"
+								}
+							},
+							"editEmail" : {
+								"__type" : "email",
+								"emailString" : "<unknown>"
+							},
+							"editTime" : {
+								"__type" : "time",
+								"time" : {
+									"__type" : "dateAndTime",
+									"dateAndTimeString" : "2026-12-27T17:26:27.363+04:00"
+								}
+							},
+							"uid" : {
+								"__type" : "uid",
+								"uidString" : "4ELyJnee5kaihBP94Gh4Cg=="
+							},
+							"code" : "response := credentials asuConnection tasks: tasks   "
+						},
+						{
+							"__type" : "pharoSnippet",
+							"children" : {
+								"__type" : "snippets",
+								"items" : [ ]
+							},
+							"createEmail" : {
+								"__type" : "email",
+								"emailString" : "<unknown>"
+							},
+							"createTime" : {
+								"__type" : "time",
+								"time" : {
+									"__type" : "dateAndTime",
+									"dateAndTimeString" : "2026-12-27T17:26:27.363+04:00"
+								}
+							},
+							"editEmail" : {
+								"__type" : "email",
+								"emailString" : "<unknown>"
+							},
+							"editTime" : {
+								"__type" : "time",
+								"time" : {
+									"__type" : "dateAndTime",
+									"dateAndTimeString" : "2026-12-27T17:26:27.363+04:00"
+								}
+							},
+							"uid" : {
+								"__type" : "uid",
+								"uidString" : "56o1RIB/kE+dfHqaVxDBrw=="
+							},
+							"code" : "obsidianImporter := \r\tObsidianImporter new \r\t\tconnection: response; \r\t\tattendance: 'C:\\Users\\Timofey\\Documents\\Export\\attendance.csv' asFileReference; \r\t\tgrades: 'C:\\Users\\Timofey\\Documents\\Export\\grades.csv' asFileReference.\r\t\t"
+						},
+						{
+							"__type" : "pharoSnippet",
+							"children" : {
+								"__type" : "snippets",
+								"items" : [ ]
+							},
+							"createEmail" : {
+								"__type" : "email",
+								"emailString" : "<unknown>"
+							},
+							"createTime" : {
+								"__type" : "time",
+								"time" : {
+									"__type" : "dateAndTime",
+									"dateAndTimeString" : "2026-12-27T17:26:27.363+04:00"
+								}
+							},
+							"editEmail" : {
+								"__type" : "email",
+								"emailString" : "<unknown>"
+							},
+							"editTime" : {
+								"__type" : "time",
+								"time" : {
+									"__type" : "dateAndTime",
+									"dateAndTimeString" : "2026-12-27T17:26:27.363+04:00"
+								}
+							},
+							"uid" : {
+								"__type" : "uid",
+								"uidString" : "hN8fkBlfKkuv2/qEJvLWfw=="
+							},
+							"code" : ""
+						},
+						{
+							"__type" : "pharoSnippet",
+							"children" : {
+								"__type" : "snippets",
+								"items" : [ ]
+							},
+							"createEmail" : {
+								"__type" : "email",
+								"emailString" : "<unknown>"
+							},
+							"createTime" : {
+								"__type" : "time",
+								"time" : {
+									"__type" : "dateAndTime",
+									"dateAndTimeString" : "2026-12-27T17:26:27.363+04:00"
+								}
+							},
+							"editEmail" : {
+								"__type" : "email",
+								"emailString" : "<unknown>"
+							},
+							"editTime" : {
+								"__type" : "time",
+								"time" : {
+									"__type" : "dateAndTime",
+									"dateAndTimeString" : "2026-12-27T17:26:27.363+04:00"
+								}
+							},
+							"uid" : {
+								"__type" : "uid",
+								"uidString" : "mQ4F5LQDeUW4MzR9bY5VMg=="
+							},
+							"code" : "well := obsidianImporter grades collect: obsidianImporter gradeStencil   "
+						},
+						{
+							"__type" : "pharoSnippet",
+							"children" : {
+								"__type" : "snippets",
+								"items" : [ ]
+							},
+							"createEmail" : {
+								"__type" : "email",
+								"emailString" : "<unknown>"
+							},
+							"createTime" : {
+								"__type" : "time",
+								"time" : {
+									"__type" : "dateAndTime",
+									"dateAndTimeString" : "2026-12-27T17:26:27.363+04:00"
+								}
+							},
+							"editEmail" : {
+								"__type" : "email",
+								"emailString" : "<unknown>"
+							},
+							"editTime" : {
+								"__type" : "time",
+								"time" : {
+									"__type" : "dateAndTime",
+									"dateAndTimeString" : "2026-12-27T17:26:27.363+04:00"
+								}
+							},
+							"uid" : {
+								"__type" : "uid",
+								"uidString" : "9KQjXhnLJEmjuH4BemZ5PQ=="
+							},
+							"code" : "rrr := well groupsOf: 100 "
+						},
+						{
+							"__type" : "pharoSnippet",
+							"children" : {
+								"__type" : "snippets",
+								"items" : [ ]
+							},
+							"createEmail" : {
+								"__type" : "email",
+								"emailString" : "<unknown>"
+							},
+							"createTime" : {
+								"__type" : "time",
+								"time" : {
+									"__type" : "dateAndTime",
+									"dateAndTimeString" : "2026-12-27T17:26:27.363+04:00"
+								}
+							},
+							"editEmail" : {
+								"__type" : "email",
+								"emailString" : "<unknown>"
+							},
+							"editTime" : {
+								"__type" : "time",
+								"time" : {
+									"__type" : "dateAndTime",
+									"dateAndTimeString" : "2026-12-27T17:26:27.363+04:00"
+								}
+							},
+							"uid" : {
+								"__type" : "uid",
+								"uidString" : "LiSb2ibNx0mG/+E+GSHMxA=="
+							},
+							"code" : "wwwww := rrr at: 8"
+						},
+						{
+							"__type" : "pharoSnippet",
+							"children" : {
+								"__type" : "snippets",
+								"items" : [ ]
+							},
+							"createEmail" : {
+								"__type" : "email",
+								"emailString" : "<unknown>"
+							},
+							"createTime" : {
+								"__type" : "time",
+								"time" : {
+									"__type" : "dateAndTime",
+									"dateAndTimeString" : "2026-12-27T17:26:27.363+04:00"
+								}
+							},
+							"editEmail" : {
+								"__type" : "email",
+								"emailString" : "<unknown>"
+							},
+							"editTime" : {
+								"__type" : "time",
+								"time" : {
+									"__type" : "dateAndTime",
+									"dateAndTimeString" : "2026-12-27T17:26:27.363+04:00"
+								}
+							},
+							"uid" : {
+								"__type" : "uid",
+								"uidString" : "5DaRAS56oEy0qy+ply/wqg=="
+							},
+							"code" : "ObsidianReplica new \r\tattendanceSource: 'H:\\Materials\\Ведомость' asFileReference;\r\tlectionSources: {\r\t\t'H:\\Materials\\Предметы\\Сети Лекции' asFileReference. \r\t\t'H:\\Materials\\Предметы\\Прог Лекции' asFileReference\r\t\t} ;\r\tpracticalSources: {\r\t'H:\\Materials\\Предметы\\Сети Практические' asFileReference.\r\t'H:\\Materials\\Предметы\\Прог Практические' asFileReference.\r\t\r\t};\r\tgroupSource: 'H:\\Materials\\Студенты' asFileReference\r\t"
+						},
+						{
+							"__type" : "gemstoneSnippet",
+							"children" : {
+								"__type" : "snippets",
+								"items" : [ ]
+							},
+							"createEmail" : {
+								"__type" : "email",
+								"emailString" : "<unknown>"
+							},
+							"createTime" : {
+								"__type" : "time",
+								"time" : {
+									"__type" : "dateAndTime",
+									"dateAndTimeString" : "2026-12-27T17:26:27.363+04:00"
+								}
+							},
+							"editEmail" : {
+								"__type" : "email",
+								"emailString" : "<unknown>"
+							},
+							"editTime" : {
+								"__type" : "time",
+								"time" : {
+									"__type" : "dateAndTime",
+									"dateAndTimeString" : "2026-12-27T17:26:27.363+04:00"
+								}
+							},
+							"uid" : {
+								"__type" : "uid",
+								"uidString" : "gUHMPFeaT0mObQHWfQYh1A=="
+							},
+							"code" : "grades addAll: wwwww",
+							"sessionIdentifier" : {
+								"__type" : "gtGemStoneDefaultSessionIdentifier"
+							}
+						},
+						{
+							"__type" : "gemstoneSnippet",
+							"children" : {
+								"__type" : "snippets",
+								"items" : [ ]
+							},
+							"createEmail" : {
+								"__type" : "email",
+								"emailString" : "<unknown>"
+							},
+							"createTime" : {
+								"__type" : "time",
+								"time" : {
+									"__type" : "dateAndTime",
+									"dateAndTimeString" : "2026-12-27T17:26:27.363+04:00"
+								}
+							},
+							"editEmail" : {
+								"__type" : "email",
+								"emailString" : "<unknown>"
+							},
+							"editTime" : {
+								"__type" : "time",
+								"time" : {
+									"__type" : "dateAndTime",
+									"dateAndTimeString" : "2026-12-27T17:26:27.363+04:00"
+								}
+							},
+							"uid" : {
+								"__type" : "uid",
+								"uidString" : "93Sayyvdnk6G4AFDzjC/jQ=="
+							},
+							"code" : "grades  first at: #student ",
+							"sessionIdentifier" : {
+								"__type" : "gtGemStoneDefaultSessionIdentifier"
+							}
+						},
+						{
+							"__type" : "pharoSnippet",
+							"children" : {
+								"__type" : "snippets",
+								"items" : [ ]
+							},
+							"createEmail" : {
+								"__type" : "email",
+								"emailString" : "<unknown>"
+							},
+							"createTime" : {
+								"__type" : "time",
+								"time" : {
+									"__type" : "dateAndTime",
+									"dateAndTimeString" : "2026-12-27T17:26:27.363+04:00"
+								}
+							},
+							"editEmail" : {
+								"__type" : "email",
+								"emailString" : "<unknown>"
+							},
+							"editTime" : {
+								"__type" : "time",
+								"time" : {
+									"__type" : "dateAndTime",
+									"dateAndTimeString" : "2026-12-27T17:26:27.363+04:00"
+								}
+							},
+							"uid" : {
+								"__type" : "uid",
+								"uidString" : "iaVHGtMW6kqTPyJ1yBDh5w=="
+							},
+							"code" : "response tasks: tasks"
+						},
+						{
+							"__type" : "gemstoneSnippet",
+							"children" : {
+								"__type" : "snippets",
+								"items" : [ ]
+							},
+							"createEmail" : {
+								"__type" : "email",
+								"emailString" : "<unknown>"
+							},
+							"createTime" : {
+								"__type" : "time",
+								"time" : {
+									"__type" : "dateAndTime",
+									"dateAndTimeString" : "2026-12-27T17:26:27.363+04:00"
+								}
+							},
+							"editEmail" : {
+								"__type" : "email",
+								"emailString" : "<unknown>"
+							},
+							"editTime" : {
+								"__type" : "time",
+								"time" : {
+									"__type" : "dateAndTime",
+									"dateAndTimeString" : "2026-12-27T17:26:27.363+04:00"
+								}
+							},
+							"uid" : {
+								"__type" : "uid",
+								"uidString" : "9nvv+Zi/S0yMVC0toIPtXQ=="
+							},
+							"code" : "111",
+							"sessionIdentifier" : {
+								"__type" : "gtGemStoneDefaultSessionIdentifier"
+							}
+						},
+						{
+							"__type" : "textSnippet",
+							"children" : {
+								"__type" : "snippets",
+								"items" : [ ]
+							},
+							"createEmail" : {
+								"__type" : "email",
+								"emailString" : "<unknown>"
+							},
+							"createTime" : {
+								"__type" : "time",
+								"time" : {
+									"__type" : "dateAndTime",
+									"dateAndTimeString" : "2026-12-27T17:26:27.363+04:00"
+								}
+							},
+							"editEmail" : {
+								"__type" : "email",
+								"emailString" : "<unknown>"
+							},
+							"editTime" : {
+								"__type" : "time",
+								"time" : {
+									"__type" : "dateAndTime",
+									"dateAndTimeString" : "2026-12-27T17:26:27.363+04:00"
+								}
+							},
+							"uid" : {
+								"__type" : "uid",
+								"uidString" : "HJbGsnzDa0qgd1eJzR6BFQ=="
+							},
+							"paragraphStyle" : {
+								"__type" : "textStyle"
+							},
+							"string" : "### Gemstone"
+						},
+						{
+							"__type" : "gemstoneSnippet",
+							"children" : {
+								"__type" : "snippets",
+								"items" : [ ]
+							},
+							"createEmail" : {
+								"__type" : "email",
+								"emailString" : "<unknown>"
+							},
+							"createTime" : {
+								"__type" : "time",
+								"time" : {
+									"__type" : "dateAndTime",
+									"dateAndTimeString" : "2026-12-27T17:26:27.363+04:00"
+								}
+							},
+							"editEmail" : {
+								"__type" : "email",
+								"emailString" : "<unknown>"
+							},
+							"editTime" : {
+								"__type" : "time",
+								"time" : {
+									"__type" : "dateAndTime",
+									"dateAndTimeString" : "2026-12-27T17:26:27.363+04:00"
+								}
+							},
+							"uid" : {
+								"__type" : "uid",
+								"uidString" : "w74tEn0Y6ES3MUyuk9lY5Q=="
+							},
+							"code" : "grades ",
+							"sessionIdentifier" : {
+								"__type" : "gtGemStoneDefaultSessionIdentifier"
+							}
+						},
+						{
+							"__type" : "gemstoneSnippet",
+							"children" : {
+								"__type" : "snippets",
+								"items" : [ ]
+							},
+							"createEmail" : {
+								"__type" : "email",
+								"emailString" : "<unknown>"
+							},
+							"createTime" : {
+								"__type" : "time",
+								"time" : {
+									"__type" : "dateAndTime",
+									"dateAndTimeString" : "2026-12-27T17:26:27.363+04:00"
+								}
+							},
+							"editEmail" : {
+								"__type" : "email",
+								"emailString" : "<unknown>"
+							},
+							"editTime" : {
+								"__type" : "time",
+								"time" : {
+									"__type" : "dateAndTime",
+									"dateAndTimeString" : "2026-12-27T17:26:27.363+04:00"
+								}
+							},
+							"uid" : {
+								"__type" : "uid",
+								"uidString" : "i2XKg7JQnkCaBsnYa95GoQ=="
+							},
+							"code" : "GsDeployer deploy: [\rMetacello new\n  repository: 'github://svenvc/NeoJSON/repository';\n  baseline: 'NeoJSON';\n  load.\r\t] ",
+							"sessionIdentifier" : {
+								"__type" : "gtGemStoneDefaultSessionIdentifier"
+							}
+						},
+						{
+							"__type" : "gemstoneSnippet",
+							"children" : {
+								"__type" : "snippets",
+								"items" : [ ]
+							},
+							"createEmail" : {
+								"__type" : "email",
+								"emailString" : "<unknown>"
+							},
+							"createTime" : {
+								"__type" : "time",
+								"time" : {
+									"__type" : "dateAndTime",
+									"dateAndTimeString" : "2026-12-27T17:26:27.363+04:00"
+								}
+							},
+							"editEmail" : {
+								"__type" : "email",
+								"emailString" : "<unknown>"
+							},
+							"editTime" : {
+								"__type" : "time",
+								"time" : {
+									"__type" : "dateAndTime",
+									"dateAndTimeString" : "2026-12-27T17:26:27.363+04:00"
+								}
+							},
+							"uid" : {
+								"__type" : "uid",
+								"uidString" : "R0obkPFofUu/fgNRwKK2SA=="
+							},
+							"code" : "GsDeployer deploy: [\r\tMetacello new\n\t\trepository: 'github://timonkot131/ASU-RSO-Exploring:master/src';\n\t\tbaseline: 'ASURSO';\r\t\tonLock: [:ex | ex honor];\r\t\tload: 'Core'. \r\t] ",
+							"sessionIdentifier" : {
+								"__type" : "gtGemStoneDefaultSessionIdentifier"
+							}
+						},
+						{
+							"__type" : "gemstoneSnippet",
+							"children" : {
+								"__type" : "snippets",
+								"items" : [ ]
+							},
+							"createEmail" : {
+								"__type" : "email",
+								"emailString" : "<unknown>"
+							},
+							"createTime" : {
+								"__type" : "time",
+								"time" : {
+									"__type" : "dateAndTime",
+									"dateAndTimeString" : "2026-12-27T17:26:27.363+04:00"
+								}
+							},
+							"editEmail" : {
+								"__type" : "email",
+								"emailString" : "<unknown>"
+							},
+							"editTime" : {
+								"__type" : "time",
+								"time" : {
+									"__type" : "dateAndTime",
+									"dateAndTimeString" : "2026-12-27T17:26:27.363+04:00"
+								}
+							},
+							"uid" : {
+								"__type" : "uid",
+								"uidString" : "WuQrQRQTUUW4sV27Bd6ZuA=="
+							},
+							"code" : " ZnClient new\n    get: 'https://google.com'. ",
+							"sessionIdentifier" : {
+								"__type" : "gtGemStoneDefaultSessionIdentifier"
+							}
+						},
+						{
+							"__type" : "gemstoneSnippet",
+							"children" : {
+								"__type" : "snippets",
+								"items" : [ ]
+							},
+							"createEmail" : {
+								"__type" : "email",
+								"emailString" : "<unknown>"
+							},
+							"createTime" : {
+								"__type" : "time",
+								"time" : {
+									"__type" : "dateAndTime",
+									"dateAndTimeString" : "2026-12-27T17:26:27.363+04:00"
+								}
+							},
+							"editEmail" : {
+								"__type" : "email",
+								"emailString" : "<unknown>"
+							},
+							"editTime" : {
+								"__type" : "time",
+								"time" : {
+									"__type" : "dateAndTime",
+									"dateAndTimeString" : "2026-12-27T17:26:27.363+04:00"
+								}
+							},
+							"uid" : {
+								"__type" : "uid",
+								"uidString" : "AisGF6IO9UimwpFWH5lKLw=="
+							},
+							"code" : "socket := GsSocket new.\nreachable := [ \n    socket connectTo: 80 on: 'google.com' timeoutMs: 2000 \n] ensure: [ \n    socket close \n].\nreachable",
+							"sessionIdentifier" : {
+								"__type" : "gtGemStoneDefaultSessionIdentifier"
+							}
+						},
+						{
+							"__type" : "gemstoneSnippet",
+							"children" : {
+								"__type" : "snippets",
+								"items" : [ ]
+							},
+							"createEmail" : {
+								"__type" : "email",
+								"emailString" : "<unknown>"
+							},
+							"createTime" : {
+								"__type" : "time",
+								"time" : {
+									"__type" : "dateAndTime",
+									"dateAndTimeString" : "2026-12-27T17:26:27.363+04:00"
+								}
+							},
+							"editEmail" : {
+								"__type" : "email",
+								"emailString" : "<unknown>"
+							},
+							"editTime" : {
+								"__type" : "time",
+								"time" : {
+									"__type" : "dateAndTime",
+									"dateAndTimeString" : "2026-12-27T17:26:27.363+04:00"
+								}
+							},
+							"uid" : {
+								"__type" : "uid",
+								"uidString" : "JI9DYPI82EKEENSrGOkswQ=="
+							},
+							"code" : "RsrReference referenceMapping at: Unicode16 put: RsrStringReference",
+							"sessionIdentifier" : {
+								"__type" : "gtGemStoneDefaultSessionIdentifier"
+							}
+						}
+					]
+				},
+				"createEmail" : {
+					"__type" : "email",
+					"emailString" : "<unknown>"
+				},
+				"createTime" : {
+					"__type" : "time",
+					"time" : {
+						"__type" : "dateAndTime",
+						"dateAndTimeString" : "2026-12-27T17:26:27.363+04:00"
+					}
+				},
+				"editEmail" : {
+					"__type" : "email",
+					"emailString" : "<unknown>"
+				},
+				"editTime" : {
+					"__type" : "time",
+					"time" : {
+						"__type" : "dateAndTime",
+						"dateAndTimeString" : "2026-12-27T17:26:27.363+04:00"
+					}
+				},
+				"uid" : {
+					"__type" : "uid",
+					"uidString" : "RjL4rCQqO0qU6KHxuJY1RA=="
+				},
+				"paragraphStyle" : {
+					"__type" : "textStyle"
+				},
+				"string" : "## Получение логина"
+			}
+		]
+	},
+	"createEmail" : {
+		"__type" : "email",
+		"emailString" : "<unknown>"
+	},
+	"createTime" : {
+		"__type" : "time",
+		"time" : {
+			"__type" : "dateAndTime",
+			"dateAndTimeString" : "2026-12-27T17:26:27.363+04:00"
+		}
+	},
+	"editEmail" : {
+		"__type" : "email",
+		"emailString" : "<unknown>"
+	},
+	"editTime" : {
+		"__type" : "time",
+		"time" : {
+			"__type" : "dateAndTime",
+			"dateAndTimeString" : "2026-12-27T17:26:27.363+04:00"
+		}
+	},
+	"pageType" : {
+		"__type" : "namedPage",
+		"title" : "АСУ-РСО"
+	},
+	"uid" : {
+		"__type" : "uuid",
+		"uuid" : "b16a9cb8-01d0-de49-8094-3f3578f1d84f"
+	}
+}
