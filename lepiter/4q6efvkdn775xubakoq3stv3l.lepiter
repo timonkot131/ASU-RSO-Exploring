@@ -102,14 +102,14 @@
 								"__type" : "time",
 								"time" : {
 									"__type" : "dateAndTime",
-									"dateAndTimeString" : "2026-12-27T17:27:35.443+04:00"
+									"dateAndTimeString" : "2026-12-27T19:01:53.759+04:00"
 								}
 							},
 							"uid" : {
 								"__type" : "uid",
 								"uidString" : "sCf/+5I+1UmvC/New+lQEA=="
 							},
-							"code" : "credentials := AsuCredentials  allInstances last"
+							"code" : "credentials := AsuCredentials  allInstances last "
 						},
 						{
 							"__type" : "textSnippet",
@@ -411,7 +411,7 @@
 								"__type" : "time",
 								"time" : {
 									"__type" : "dateAndTime",
-									"dateAndTimeString" : "2026-12-27T17:26:27.363+04:00"
+									"dateAndTimeString" : "2026-12-27T19:11:31.567+04:00"
 								}
 							},
 							"uid" : {
@@ -488,7 +488,46 @@
 							},
 							"code" : "grades addAll: wwwww",
 							"sessionIdentifier" : {
-								"__type" : "gtGemStoneDefaultSessionIdentifier"
+								"__type" : "gtGemStoneExplicitSessionIdentifier",
+								"sessionName" : "lessonsource:1"
+							}
+						},
+						{
+							"__type" : "gemstoneSnippet",
+							"children" : {
+								"__type" : "snippets",
+								"items" : [ ]
+							},
+							"createEmail" : {
+								"__type" : "email",
+								"emailString" : "<unknown>"
+							},
+							"createTime" : {
+								"__type" : "time",
+								"time" : {
+									"__type" : "dateAndTime",
+									"dateAndTimeString" : "2026-12-27T19:10:46.445+04:00"
+								}
+							},
+							"editEmail" : {
+								"__type" : "email",
+								"emailString" : "<unknown>"
+							},
+							"editTime" : {
+								"__type" : "time",
+								"time" : {
+									"__type" : "dateAndTime",
+									"dateAndTimeString" : "2026-12-27T19:10:52.82+04:00"
+								}
+							},
+							"uid" : {
+								"__type" : "uid",
+								"uidString" : "lD3NlRiC2EGKmbhTD9fTBA=="
+							},
+							"code" : "",
+							"sessionIdentifier" : {
+								"__type" : "gtGemStoneExplicitSessionIdentifier",
+								"sessionName" : "lessonsource:1"
 							}
 						},
 						{

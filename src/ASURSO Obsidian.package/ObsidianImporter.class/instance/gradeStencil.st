@@ -7,7 +7,7 @@ gradeStencil
 		at: #grade put: each grade jsonObject;
 		at: #task put: (SubjectTask new name: each task jsonObject);
 		at: #subject put: (StudySubject new name: each subject jsonObject);
-		at: #group put: (StudentGroup new name: each group jsonObject);
+		at: #group put: (AsuStudentGroup new name: each group jsonObject);
 		at: #student
 			put: (SubjectStudent new
 					lastName: firstLast first;

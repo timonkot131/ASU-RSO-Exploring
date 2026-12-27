@@ -102,14 +102,14 @@
 								"__type" : "time",
 								"time" : {
 									"__type" : "dateAndTime",
-									"dateAndTimeString" : "2026-12-27T17:26:27.363+04:00"
+									"dateAndTimeString" : "2026-12-27T19:01:53.759+04:00"
 								}
 							},
 							"uid" : {
 								"__type" : "uid",
 								"uidString" : "sCf/+5I+1UmvC/New+lQEA=="
 							},
-							"code" : "orgSession := 'CfDJ8HJMVIkQ7L1MqWQuoGCnoRmSm2CUvpHAA2JEC3c9PK4BWP5PgTo2JXR1vU1Yrb+7CR0B9PZgKddjAroaxLOQ1NxsgmXNb0KiVubq5SgVBaqoRxPdNoOM1BHeDCbOddU4yLkT8VfKTAmwtRb20apoEweuvLI0lpZOfaV8d/1b+zL8'.\rculture := 'c=ru|uic=ru'.\rcredentials := AsuCredentials new\r\t\t\t\t\tisRemember: false;\r\t\t\t\t\tpassword: 'Wbpy7oNXYejz49EKovkiZiI2PGNvJyvDat03mvPY4B4=';\r\t\t\t\t\tlogin: 'лазарев70' "
+							"code" : "credentials := AsuCredentials  allInstances last "
 						},
 						{
 							"__type" : "textSnippet",
@@ -434,6 +434,40 @@
 								"__type" : "time",
 								"time" : {
 									"__type" : "dateAndTime",
+									"dateAndTimeString" : "2026-12-27T19:10:54.886+04:00"
+								}
+							},
+							"editEmail" : {
+								"__type" : "email",
+								"emailString" : "<unknown>"
+							},
+							"editTime" : {
+								"__type" : "time",
+								"time" : {
+									"__type" : "dateAndTime",
+									"dateAndTimeString" : "2026-12-27T19:11:07.53+04:00"
+								}
+							},
+							"uid" : {
+								"__type" : "uid",
+								"uidString" : "qxDvXEQe0UWB4ghtyXILOw=="
+							},
+							"code" : "Gtsess"
+						},
+						{
+							"__type" : "pharoSnippet",
+							"children" : {
+								"__type" : "snippets",
+								"items" : [ ]
+							},
+							"createEmail" : {
+								"__type" : "email",
+								"emailString" : "<unknown>"
+							},
+							"createTime" : {
+								"__type" : "time",
+								"time" : {
+									"__type" : "dateAndTime",
 									"dateAndTimeString" : "2026-12-27T17:26:27.363+04:00"
 								}
 							},
@@ -486,7 +520,49 @@
 								"__type" : "uid",
 								"uidString" : "gUHMPFeaT0mObQHWfQYh1A=="
 							},
-							"code" : "grades addAll: wwwww"
+							"code" : "grades addAll: wwwww",
+							"sessionIdentifier" : {
+								"__type" : "gtGemStoneExplicitSessionIdentifier",
+								"sessionName" : "lessonsource:1"
+							}
+						},
+						{
+							"__type" : "gemstoneSnippet",
+							"children" : {
+								"__type" : "snippets",
+								"items" : [ ]
+							},
+							"createEmail" : {
+								"__type" : "email",
+								"emailString" : "<unknown>"
+							},
+							"createTime" : {
+								"__type" : "time",
+								"time" : {
+									"__type" : "dateAndTime",
+									"dateAndTimeString" : "2026-12-27T19:10:46.445+04:00"
+								}
+							},
+							"editEmail" : {
+								"__type" : "email",
+								"emailString" : "<unknown>"
+							},
+							"editTime" : {
+								"__type" : "time",
+								"time" : {
+									"__type" : "dateAndTime",
+									"dateAndTimeString" : "2026-12-27T19:10:52.82+04:00"
+								}
+							},
+							"uid" : {
+								"__type" : "uid",
+								"uidString" : "lD3NlRiC2EGKmbhTD9fTBA=="
+							},
+							"code" : "",
+							"sessionIdentifier" : {
+								"__type" : "gtGemStoneExplicitSessionIdentifier",
+								"sessionName" : "lessonsource:1"
+							}
 						},
 						{
 							"__type" : "gemstoneSnippet",
@@ -520,7 +596,10 @@
 								"__type" : "uid",
 								"uidString" : "93Sayyvdnk6G4AFDzjC/jQ=="
 							},
-							"code" : "grades  first at: #student "
+							"code" : "grades  first at: #student ",
+							"sessionIdentifier" : {
+								"__type" : "gtGemStoneDefaultSessionIdentifier"
+							}
 						},
 						{
 							"__type" : "pharoSnippet",
@@ -588,7 +667,10 @@
 								"__type" : "uid",
 								"uidString" : "9nvv+Zi/S0yMVC0toIPtXQ=="
 							},
-							"code" : "111"
+							"code" : "111",
+							"sessionIdentifier" : {
+								"__type" : "gtGemStoneDefaultSessionIdentifier"
+							}
 						},
 						{
 							"__type" : "textSnippet",
@@ -659,7 +741,10 @@
 								"__type" : "uid",
 								"uidString" : "w74tEn0Y6ES3MUyuk9lY5Q=="
 							},
-							"code" : "grades "
+							"code" : "grades ",
+							"sessionIdentifier" : {
+								"__type" : "gtGemStoneDefaultSessionIdentifier"
+							}
 						},
 						{
 							"__type" : "gemstoneSnippet",
@@ -693,7 +778,10 @@
 								"__type" : "uid",
 								"uidString" : "i2XKg7JQnkCaBsnYa95GoQ=="
 							},
-							"code" : "GsDeployer deploy: [\rMetacello new\n  repository: 'github://svenvc/NeoJSON/repository';\n  baseline: 'NeoJSON';\n  load.\r\t] "
+							"code" : "GsDeployer deploy: [\rMetacello new\n  repository: 'github://svenvc/NeoJSON/repository';\n  baseline: 'NeoJSON';\n  load.\r\t] ",
+							"sessionIdentifier" : {
+								"__type" : "gtGemStoneDefaultSessionIdentifier"
+							}
 						},
 						{
 							"__type" : "gemstoneSnippet",
@@ -727,7 +815,10 @@
 								"__type" : "uid",
 								"uidString" : "R0obkPFofUu/fgNRwKK2SA=="
 							},
-							"code" : "GsDeployer deploy: [\r\tMetacello new\n\t\trepository: 'github://timonkot131/ASU-RSO-Exploring:master/src';\n\t\tbaseline: 'ASURSO';\r\t\tonLock: [:ex | ex honor];\r\t\tload: 'Core'. \r\t] "
+							"code" : "GsDeployer deploy: [\r\tMetacello new\n\t\trepository: 'github://timonkot131/ASU-RSO-Exploring:master/src';\n\t\tbaseline: 'ASURSO';\r\t\tonLock: [:ex | ex honor];\r\t\tload: 'Core'. \r\t] ",
+							"sessionIdentifier" : {
+								"__type" : "gtGemStoneDefaultSessionIdentifier"
+							}
 						},
 						{
 							"__type" : "gemstoneSnippet",
@@ -761,7 +852,10 @@
 								"__type" : "uid",
 								"uidString" : "WuQrQRQTUUW4sV27Bd6ZuA=="
 							},
-							"code" : " ZnClient new\n    get: 'https://google.com'. "
+							"code" : " ZnClient new\n    get: 'https://google.com'. ",
+							"sessionIdentifier" : {
+								"__type" : "gtGemStoneDefaultSessionIdentifier"
+							}
 						},
 						{
 							"__type" : "gemstoneSnippet",
@@ -795,7 +889,10 @@
 								"__type" : "uid",
 								"uidString" : "AisGF6IO9UimwpFWH5lKLw=="
 							},
-							"code" : "socket := GsSocket new.\nreachable := [ \n    socket connectTo: 80 on: 'google.com' timeoutMs: 2000 \n] ensure: [ \n    socket close \n].\nreachable"
+							"code" : "socket := GsSocket new.\nreachable := [ \n    socket connectTo: 80 on: 'google.com' timeoutMs: 2000 \n] ensure: [ \n    socket close \n].\nreachable",
+							"sessionIdentifier" : {
+								"__type" : "gtGemStoneDefaultSessionIdentifier"
+							}
 						},
 						{
 							"__type" : "gemstoneSnippet",
@@ -829,7 +926,10 @@
 								"__type" : "uid",
 								"uidString" : "JI9DYPI82EKEENSrGOkswQ=="
 							},
-							"code" : "RsrReference referenceMapping at: Unicode16 put: RsrStringReference"
+							"code" : "RsrReference referenceMapping at: Unicode16 put: RsrStringReference",
+							"sessionIdentifier" : {
+								"__type" : "gtGemStoneDefaultSessionIdentifier"
+							}
 						}
 					]
 				},

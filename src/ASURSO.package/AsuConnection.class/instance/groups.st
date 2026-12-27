@@ -6,6 +6,6 @@ groups
 	items := client withStreaming: [ | znStream |
 			znStream := ZnCharacterReadStream on: client get.
 			(NeoJSONReader on: znStream)
-				mapInstVarsFor: StudentGroup;
-				nextListAs: StudentGroup].
+				mapInstVarsFor: AsuStudentGroup;
+				nextListAs: AsuStudentGroup].
 	^items collect: [:x | x connection: self].

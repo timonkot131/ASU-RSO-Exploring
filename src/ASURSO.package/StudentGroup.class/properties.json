@@ -10,7 +10,8 @@
 		"yearNumber",
 		"name",
 		"id",
-		"connection"
+		"connection",
+		"journal"
 	],
 	"name" : "StudentGroup",
 	"type" : "normal"

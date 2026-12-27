@@ -55,7 +55,7 @@
 					"__type" : "time",
 					"time" : {
 						"__type" : "dateAndTime",
-						"dateAndTimeString" : "2026-12-27T17:25:05.247+04:00"
+						"dateAndTimeString" : "2026-12-27T19:12:15.129+04:00"
 					}
 				},
 				"editEmail" : {
@@ -66,14 +66,51 @@
 					"__type" : "time",
 					"time" : {
 						"__type" : "dateAndTime",
-						"dateAndTimeString" : "2026-12-27T17:25:05.247+04:00"
+						"dateAndTimeString" : "2026-12-27T19:12:15.129+04:00"
 					}
 				},
 				"uid" : {
 					"__type" : "uid",
-					"uidString" : "NH2YaD3ZLE6Zoi2R2Bgw5w=="
+					"uidString" : "UKWj5ghWf0qlyrxe7vMjxg=="
 				},
-				"code" : "GsSecureSocket useCACertificateDirectoryForClients: '/etc/ssl/certs'\r"
+				"code" : "GsSecureSocket useCACertificateDirectoryForClients: '/etc/ssl/certs'",
+				"sessionIdentifier" : {
+					"__type" : "gtGemStoneDefaultSessionIdentifier"
+				}
+			},
+			{
+				"__type" : "pharoSnippet",
+				"children" : {
+					"__type" : "snippets",
+					"items" : [ ]
+				},
+				"createEmail" : {
+					"__type" : "email",
+					"emailString" : "<unknown>"
+				},
+				"createTime" : {
+					"__type" : "time",
+					"time" : {
+						"__type" : "dateAndTime",
+						"dateAndTimeString" : "2026-12-27T19:12:25.805+04:00"
+					}
+				},
+				"editEmail" : {
+					"__type" : "email",
+					"emailString" : "<unknown>"
+				},
+				"editTime" : {
+					"__type" : "time",
+					"time" : {
+						"__type" : "dateAndTime",
+						"dateAndTimeString" : "2026-12-27T19:15:39.741+04:00"
+					}
+				},
+				"uid" : {
+					"__type" : "uid",
+					"uidString" : "8oBXX0TqrkWv2Mag+XldMQ=="
+				},
+				"code" : "GtGemStoneSessionRegistry default"
 			},
 			{
 				"__type" : "textSnippet",
