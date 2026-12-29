@@ -112,6 +112,40 @@
 							"code" : "credentials := AsuCredentials  allInstances last "
 						},
 						{
+							"__type" : "pharoSnippet",
+							"children" : {
+								"__type" : "snippets",
+								"items" : [ ]
+							},
+							"createEmail" : {
+								"__type" : "email",
+								"emailString" : "<unknown>"
+							},
+							"createTime" : {
+								"__type" : "time",
+								"time" : {
+									"__type" : "dateAndTime",
+									"dateAndTimeString" : "2026-12-28T13:51:47.969967+04:00"
+								}
+							},
+							"editEmail" : {
+								"__type" : "email",
+								"emailString" : "<unknown>"
+							},
+							"editTime" : {
+								"__type" : "time",
+								"time" : {
+									"__type" : "dateAndTime",
+									"dateAndTimeString" : "2026-12-28T13:52:06.479786+04:00"
+								}
+							},
+							"uid" : {
+								"__type" : "uid",
+								"uidString" : "S9ZPJC14SxSzOfv1IFMFjg=="
+							},
+							"code" : "GradeExecution"
+						},
+						{
 							"__type" : "textSnippet",
 							"children" : {
 								"__type" : "snippets",
@@ -207,7 +241,7 @@
 								"__type" : "time",
 								"time" : {
 									"__type" : "dateAndTime",
-									"dateAndTimeString" : "2026-12-27T17:26:27.363+04:00"
+									"dateAndTimeString" : "2026-12-28T16:11:12.159483+04:00"
 								}
 							},
 							"uid" : {
@@ -275,14 +309,48 @@
 								"__type" : "time",
 								"time" : {
 									"__type" : "dateAndTime",
-									"dateAndTimeString" : "2026-12-27T17:26:27.363+04:00"
+									"dateAndTimeString" : "2026-12-28T13:50:43.840413+04:00"
 								}
 							},
 							"uid" : {
 								"__type" : "uid",
 								"uidString" : "56o1RIB/kE+dfHqaVxDBrw=="
 							},
-							"code" : "obsidianImporter := \r\tObsidianImporter new \r\t\tconnection: response; \r\t\tattendance: 'C:\\Users\\Timofey\\Documents\\Export\\attendance.csv' asFileReference; \r\t\tgrades: 'C:\\Users\\Timofey\\Documents\\Export\\grades.csv' asFileReference.\r\t\t"
+							"code" : "obsidianImporter := \r\tObsidianImporter new \r\t\tconnection: response;  \r\t\tattendance: 'C:\\Users\\Timofey\\Documents\\Export\\attendance.csv' asFileReference; \r\t\tgrades: 'C:\\Users\\Timofey\\Documents\\Export\\grades.csv' asFileReference.\r\t\t"
+						},
+						{
+							"__type" : "pharoSnippet",
+							"children" : {
+								"__type" : "snippets",
+								"items" : [ ]
+							},
+							"createEmail" : {
+								"__type" : "email",
+								"emailString" : "<unknown>"
+							},
+							"createTime" : {
+								"__type" : "time",
+								"time" : {
+									"__type" : "dateAndTime",
+									"dateAndTimeString" : "2026-12-28T15:07:44.410058+04:00"
+								}
+							},
+							"editEmail" : {
+								"__type" : "email",
+								"emailString" : "<unknown>"
+							},
+							"editTime" : {
+								"__type" : "time",
+								"time" : {
+									"__type" : "dateAndTime",
+									"dateAndTimeString" : "2026-12-28T15:07:45.31529+04:00"
+								}
+							},
+							"uid" : {
+								"__type" : "uid",
+								"uidString" : "zvy7KRCNTWaM+iNW37MFrw=="
+							},
+							"code" : "obsidianImporter := \r\tObsidianImporter new \r\t\tconnection: response; \r\t\tattendance: '/home/timonkot13/Экспорт/attendance.csv' asFileReference;\r\t\tgrades: '/home/timonkot13/Экспорт/grades.csv' asFileReference."
 						},
 						{
 							"__type" : "pharoSnippet",
@@ -343,14 +411,14 @@
 								"__type" : "time",
 								"time" : {
 									"__type" : "dateAndTime",
-									"dateAndTimeString" : "2026-12-27T17:26:27.363+04:00"
+									"dateAndTimeString" : "2026-12-28T16:10:42.199736+04:00"
 								}
 							},
 							"uid" : {
 								"__type" : "uid",
 								"uidString" : "mQ4F5LQDeUW4MzR9bY5VMg=="
 							},
-							"code" : "well := obsidianImporter grades collect: obsidianImporter gradeStencil   "
+							"code" : "well := obsidianImporter grades collect: obsidianImporter gradeStencil"
 						},
 						{
 							"__type" : "pharoSnippet",
@@ -411,7 +479,7 @@
 								"__type" : "time",
 								"time" : {
 									"__type" : "dateAndTime",
-									"dateAndTimeString" : "2026-12-27T17:26:27.363+04:00"
+									"dateAndTimeString" : "2026-12-27T19:11:31.567+04:00"
 								}
 							},
 							"uid" : {
@@ -419,40 +487,6 @@
 								"uidString" : "LiSb2ibNx0mG/+E+GSHMxA=="
 							},
 							"code" : "wwwww := rrr at: 8"
-						},
-						{
-							"__type" : "pharoSnippet",
-							"children" : {
-								"__type" : "snippets",
-								"items" : [ ]
-							},
-							"createEmail" : {
-								"__type" : "email",
-								"emailString" : "<unknown>"
-							},
-							"createTime" : {
-								"__type" : "time",
-								"time" : {
-									"__type" : "dateAndTime",
-									"dateAndTimeString" : "2026-12-27T19:10:54.886+04:00"
-								}
-							},
-							"editEmail" : {
-								"__type" : "email",
-								"emailString" : "<unknown>"
-							},
-							"editTime" : {
-								"__type" : "time",
-								"time" : {
-									"__type" : "dateAndTime",
-									"dateAndTimeString" : "2026-12-27T19:11:07.53+04:00"
-								}
-							},
-							"uid" : {
-								"__type" : "uid",
-								"uidString" : "qxDvXEQe0UWB4ghtyXILOw=="
-							},
-							"code" : "Gtsess"
 						},
 						{
 							"__type" : "pharoSnippet",
@@ -540,6 +574,44 @@
 								"__type" : "time",
 								"time" : {
 									"__type" : "dateAndTime",
+									"dateAndTimeString" : "2026-12-28T15:48:43.032283+04:00"
+								}
+							},
+							"editEmail" : {
+								"__type" : "email",
+								"emailString" : "<unknown>"
+							},
+							"editTime" : {
+								"__type" : "time",
+								"time" : {
+									"__type" : "dateAndTime",
+									"dateAndTimeString" : "2026-12-28T15:55:31.570153+04:00"
+								}
+							},
+							"uid" : {
+								"__type" : "uid",
+								"uidString" : "UaI5UQ5RSqKLjp6qNiY6Ww=="
+							},
+							"code" : "1 + 1",
+							"sessionIdentifier" : {
+								"__type" : "gtGemStoneExplicitSessionIdentifier",
+								"sessionName" : "lessonsource:1"
+							}
+						},
+						{
+							"__type" : "gemstoneSnippet",
+							"children" : {
+								"__type" : "snippets",
+								"items" : [ ]
+							},
+							"createEmail" : {
+								"__type" : "email",
+								"emailString" : "<unknown>"
+							},
+							"createTime" : {
+								"__type" : "time",
+								"time" : {
+									"__type" : "dateAndTime",
 									"dateAndTimeString" : "2026-12-27T19:10:46.445+04:00"
 								}
 							},
@@ -551,14 +623,14 @@
 								"__type" : "time",
 								"time" : {
 									"__type" : "dateAndTime",
-									"dateAndTimeString" : "2026-12-27T19:10:52.82+04:00"
+									"dateAndTimeString" : "2026-12-29T13:18:24.697995+04:00"
 								}
 							},
 							"uid" : {
 								"__type" : "uid",
 								"uidString" : "lD3NlRiC2EGKmbhTD9fTBA=="
 							},
-							"code" : "",
+							"code" : "1 + 11211cc",
 							"sessionIdentifier" : {
 								"__type" : "gtGemStoneExplicitSessionIdentifier",
 								"sessionName" : "lessonsource:1"

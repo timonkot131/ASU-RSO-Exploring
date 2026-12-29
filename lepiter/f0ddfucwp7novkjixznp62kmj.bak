@@ -75,7 +75,8 @@
 				},
 				"code" : "GsSecureSocket useCACertificateDirectoryForClients: '/etc/ssl/certs'",
 				"sessionIdentifier" : {
-					"__type" : "gtGemStoneDefaultSessionIdentifier"
+					"__type" : "gtGemStoneExplicitSessionIdentifier",
+					"sessionName" : "lessonsource:default"
 				}
 			},
 			{
@@ -103,14 +104,128 @@
 					"__type" : "time",
 					"time" : {
 						"__type" : "dateAndTime",
-						"dateAndTimeString" : "2026-12-27T19:13:07.107+04:00"
+						"dateAndTimeString" : "2026-12-27T19:15:39.741+04:00"
 					}
 				},
 				"uid" : {
 					"__type" : "uid",
 					"uidString" : "8oBXX0TqrkWv2Mag+XldMQ=="
 				},
-				"code" : ""
+				"code" : "GtGemStoneSessionRegistry default"
+			},
+			{
+				"__type" : "gemstoneSnippet",
+				"children" : {
+					"__type" : "snippets",
+					"items" : [ ]
+				},
+				"createEmail" : {
+					"__type" : "email",
+					"emailString" : "<unknown>"
+				},
+				"createTime" : {
+					"__type" : "time",
+					"time" : {
+						"__type" : "dateAndTime",
+						"dateAndTimeString" : "2026-12-29T14:44:52.138918+04:00"
+					}
+				},
+				"editEmail" : {
+					"__type" : "email",
+					"emailString" : "<unknown>"
+				},
+				"editTime" : {
+					"__type" : "time",
+					"time" : {
+						"__type" : "dateAndTime",
+						"dateAndTimeString" : "2026-12-29T14:44:53.643273+04:00"
+					}
+				},
+				"uid" : {
+					"__type" : "uid",
+					"uidString" : "LgSXj+umTrGgJFiIESrNRw=="
+				},
+				"code" : "GtGemStoneTranscript current enable ",
+				"sessionIdentifier" : {
+					"__type" : "gtGemStoneExplicitSessionIdentifier",
+					"sessionName" : "lessonsource:default"
+				}
+			},
+			{
+				"__type" : "gemstoneSnippet",
+				"children" : {
+					"__type" : "snippets",
+					"items" : [ ]
+				},
+				"createEmail" : {
+					"__type" : "email",
+					"emailString" : "<unknown>"
+				},
+				"createTime" : {
+					"__type" : "time",
+					"time" : {
+						"__type" : "dateAndTime",
+						"dateAndTimeString" : "2026-12-29T14:44:57.235112+04:00"
+					}
+				},
+				"editEmail" : {
+					"__type" : "email",
+					"emailString" : "<unknown>"
+				},
+				"editTime" : {
+					"__type" : "time",
+					"time" : {
+						"__type" : "dateAndTime",
+						"dateAndTimeString" : "2026-12-29T14:45:03.664815+04:00"
+					}
+				},
+				"uid" : {
+					"__type" : "uid",
+					"uidString" : "hmVl4sE1Rd2nP1tZgJ63qQ=="
+				},
+				"code" : "GtGemStoneSessionRegistry defaultSession remoteTranscript",
+				"sessionIdentifier" : {
+					"__type" : "gtGemStoneExplicitSessionIdentifier",
+					"sessionName" : "lessonsource:default"
+				}
+			},
+			{
+				"__type" : "gemstoneSnippet",
+				"children" : {
+					"__type" : "snippets",
+					"items" : [ ]
+				},
+				"createEmail" : {
+					"__type" : "email",
+					"emailString" : "<unknown>"
+				},
+				"createTime" : {
+					"__type" : "time",
+					"time" : {
+						"__type" : "dateAndTime",
+						"dateAndTimeString" : "2026-12-29T14:45:15.134195+04:00"
+					}
+				},
+				"editEmail" : {
+					"__type" : "email",
+					"emailString" : "<unknown>"
+				},
+				"editTime" : {
+					"__type" : "time",
+					"time" : {
+						"__type" : "dateAndTime",
+						"dateAndTimeString" : "2026-12-29T14:45:18.691564+04:00"
+					}
+				},
+				"uid" : {
+					"__type" : "uid",
+					"uidString" : "d4SId5NdTzqlBDODgEwzDQ=="
+				},
+				"code" : "GtGemStoneTranscript current \r\tcrShow: 'haba2'",
+				"sessionIdentifier" : {
+					"__type" : "gtGemStoneExplicitSessionIdentifier",
+					"sessionName" : "lessonsource:default"
+				}
 			},
 			{
 				"__type" : "textSnippet",
